@@ -1,0 +1,12 @@
+{
+  "name": "builds-so",
+  "interface": { "displayName": "builds.so" },
+  "plugins": [
+    {
+      "name": "builds",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

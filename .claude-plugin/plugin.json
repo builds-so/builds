@@ -1,0 +1,7 @@
+{
+  "name": "builds",
+  "version": "1.0.0",
+  "description": "Publish pages, work issues, search what your company knows and grow on X, with one command for all .so apps.",
+  "author": { "name": "builds.so", "email": "hello@builds.so", "url": "https://builds.so" },
+  "homepage": "https://builds.so"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "builds-so",
+  "description": "The plugin for all .so apps",
+  "owner": { "name": "builds.so", "email": "hello@builds.so" },
+  "plugins": [{ "name": "builds", "source": "./" }]
+}
