@@ -31,6 +31,8 @@ Then start your agent and type the name, and what you want:
 - Codex, with the plugin alone: `$builds:builds`
 - Antigravity: `/builds:builds`
 
+Codex asks to allow the network at the first `builds` command. Say yes: it talks to builds.so and its apps.
+
 ### Updates
 
 - Claude Code: `claude plugin marketplace update builds-so && claude plugin update builds@builds-so`, then start it again. Or switch on auto-update for builds-so under Marketplaces in `/plugin`.
