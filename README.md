@@ -48,7 +48,7 @@ Codex asks to allow the network at the first `builds` command. Say yes: it talks
 | `/builds:searches` | Finds what your company has written down |
 | `/builds:shares` | Finds posts on X that are taking off, with a reply for you to post |
 | `/builds:answers` | Reads how your site does in search and AI answers, and what to do next |
-| `/builds answers-5128c0a1` | Does the piece of work behind a code that an app gave you, up to a pull request |
+| `/builds answers-5128c0a1` | Does the piece of work behind a code that an app gave you, up to a pull request or the new version of a page |
 | `/builds:builds` | Says where you are signed in, and finds the right app |
 
 In Codex they begin with a dollar sign, such as `$builds:uploads`. You can also just ask, such as "publish this folder".
