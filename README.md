@@ -1,6 +1,6 @@
 # builds
 
-One plugin for all .so apps, for Claude Code, Codex and Antigravity. It has a skill for each app, and each works through the `builds` command.
+One plugin for all .so apps, for Claude Code, Codex, Grok Build and Antigravity. It has a skill for each app, and each works through the `builds` command.
 
 ## Install
 
@@ -18,6 +18,12 @@ Codex:
 codex plugin marketplace add builds-so/builds && codex plugin add builds@builds-so
 ```
 
+Grok Build:
+
+```sh
+grok plugin install builds-so/builds --trust
+```
+
 Antigravity:
 
 ```sh
@@ -27,9 +33,8 @@ agy plugin install https://github.com/builds-so/builds
 Then start your agent and type the name, and what you want:
 
 - Claude Code: `/builds`
-- Codex, with the `builds` command: `$builds`
-- Codex, with the plugin alone: `$builds:builds`
-- Antigravity: `/builds:builds`
+- Codex: `$builds:builds`
+- Grok Build and Antigravity: `/builds:builds`
 
 Codex asks to allow the network at the first `builds` command. Say yes: it talks to builds.so and its apps.
 
@@ -37,6 +42,7 @@ Codex asks to allow the network at the first `builds` command. Say yes: it talks
 
 - Claude Code: `claude plugin marketplace update builds-so && claude plugin update builds@builds-so`, then start it again. Or switch on auto-update for builds-so under Marketplaces in `/plugin`.
 - Codex brings a new version in when it starts.
+- Grok Build: `grok plugin update builds`, then start it again.
 - Antigravity: run the install line again.
 
 ## The skills
@@ -51,8 +57,15 @@ Codex asks to allow the network at the first `builds` command. Say yes: it talks
 | `/builds answers-5128c0a1` | Does the piece of work behind a code that an app gave you, up to a pull request or the new version of a page |
 | `/builds:builds` | Says where you are signed in, and finds the right app |
 
-In Codex they begin with a dollar sign, such as `$builds:uploads`. You can also just ask, such as "publish this folder".
+In Codex they begin with a dollar sign, such as `$builds:uploads`. You can also just ask, such as "publish this folder". If Grok Build says that `/builds` names more than one skill, type `/builds:builds`.
 
-The command comes from `curl -fsSL https://builds.so/install.sh | sh`, on macOS and Linux. `builds login` signs your machine in, and the skill does that with you the first time.
+The plugin works through the `builds` command. The first time, the skill asks you, installs it on macOS and Linux with `curl -fsSL https://builds.so/install.sh | sh -s -- --no-skills`, and signs your machine in with `builds login`. Without `--no-skills` that line also writes the same skills into your home, for agents that have no plugin.
 
-The plugin holds text alone: no server, no hook and no key. Questions go to hello@builds.so.
+## What it runs and sends
+
+- The plugin is text and its picture: no server, no hook and no key. Your agent runs the `builds` command, and the installer above if the command is missing and you say yes.
+- The command talks to builds.so and its apps, signed in as you. It sends what you ask for, such as the files of a page you publish or the words you search for.
+- Most of the skills bring something back from your apps, such as an issue, a comment or a page. Your agent reads it, and so may whoever makes your agent.
+- What we keep and for how long: https://builds.so/privacy
+
+Questions go to hello@builds.so.

@@ -1,7 +1,8 @@
 {
   "name": "builds",
-  "version": "1.2.5",
+  "version": "1.2.6",
   "description": "Publish pages, work issues, search what your company knows, grow on X and see how your site does in AI answers, with one command for all .so apps.",
   "author": { "name": "builds.so", "email": "hello@builds.so", "url": "https://builds.so" },
-  "homepage": "https://builds.so"
+  "homepage": "https://builds.so",
+  "license": "MIT"
 }
