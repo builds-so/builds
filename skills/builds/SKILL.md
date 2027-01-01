@@ -21,10 +21,7 @@ If you cannot open a pull request, say why and leave the branch. It is not done.
 
 ## Sign in
 
-Exit 4 means signed out. Run one in the background, give the user its address and code, and wait up to ten minutes:
-
-- `builds login --no-browser` for issues, uploads, searches, answers and codes. When a code asks for it, `builds login --again`
-- `builds login shares --no-browser`, which needs a browser on this machine
+Exit 4 means signed out. Run `builds login --no-browser` in the background, give the user its address and code, and wait up to ten minutes. It is one code for issues, uploads, searches, shares, answers and codes. When one of them asks for it, `builds login --again`.
 
 Never ask for a key.
 
