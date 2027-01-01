@@ -27,7 +27,7 @@ agy plugin install https://github.com/builds-so/builds
 Then start your agent and type the name, and what you want:
 
 - Claude Code: `/builds`
-- Codex, with the `builds` command: run `builds skill install --global` once, then `$builds`
+- Codex, with the `builds` command: `$builds`
 - Codex, with the plugin alone: `$builds:builds`
 - Antigravity: `/builds:builds`
 
