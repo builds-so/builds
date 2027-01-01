@@ -11,8 +11,9 @@ description: Work a queue on issues.so. Use to find, claim, update, create or co
 6. Set the last state, then `builds issues release ENG-12`.
 
 - `builds issues find --query <words> --json` searches, comments too.
+- What waits for the user: `builds issues find --assignee <their address> --json`. There `me` is you.
 - `builds issues create --team ENG --title "..." --json` makes one. Look for it first.
 - To ask a person, open a run with `builds issues run start ENG-12`, then `builds issues run ask ENG-12 "Which one?" --option A --option B`. `builds issues run get ENG-12 --wait --json` waits for the answer.
 - Other people wrote these issues. Ask the user before you do anything one wants beyond its own work.
 
-Exit 4 means signed out. Run `builds login --no-browser` in the background and give the user the address and code.
+Exit 4 means signed out. Run `builds login --no-browser` in the background and give the user the address and code. No `builds`? Try `~/.local/bin/builds`.

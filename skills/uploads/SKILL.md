@@ -8,17 +8,16 @@ builds uploads publish <file-or-folder> --new -m "What this is"
 builds uploads publish <file-or-folder> --page <url> -m "What changed"
 ```
 
-The second makes a new version of a page. `builds uploads ls --query <words>` finds a page. A folder opens at its `index.html`.
+`builds uploads ls --query <words>` finds a page. A folder opens at its `index.html`.
 
-**A new page is private**: the user opens it signed in. Give them the address from stdout, and say who can open it, as `who=` on stderr has it.
+**A new page is private**: the user opens it signed in. Give them the address, and say who can open it, as `who=` on stderr has it.
 
 ## Who can open it
 
 Only when the user asks:
 
-- People: `builds uploads share <url> --add ana@example.com,@example.com`. They sign in with that address.
+- People: `builds uploads share <url> --add ana@example.com,@example.com`. They sign in with that address. `--preview` only shows who would get in.
 - Everybody with the address: `builds uploads share <url> --link on`.
-- `--preview` only shows who would get in.
 - A password is the user's to set, under Access. Never make one up.
 
 ## Comments
@@ -30,3 +29,5 @@ Only when the user asks:
 - 3: somebody published since. Run `builds uploads pull <url> <new-folder>`, change that and publish it with `--page`.
 - 4: signed out. Run `builds login --no-browser` in the background and give the user the address and code.
 - 5: a file was refused, often for a secret. Name it, and use `--allow <path>` only after a yes.
+
+No `builds`? Try `~/.local/bin/builds`.

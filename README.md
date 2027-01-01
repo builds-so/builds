@@ -36,7 +36,7 @@ Then start your agent and type the name, and what you want:
 - Codex: `$builds:builds`
 - Grok Build and Antigravity: `/builds:builds`
 
-Codex asks to allow the network at the first `builds` command. Say yes: it talks to builds.so and its apps.
+Codex asks before a `builds` command may use the network. Say yes, best for all commands that begin with `builds`: they talk to builds.so and its apps. `codex exec` can't ask, so give it the network with `--sandbox workspace-write -c sandbox_workspace_write.network_access=true`. For shares, add `--add-dir ~/.config/shares`, where it keeps its sign-in.
 
 ### Updates
 
@@ -57,7 +57,7 @@ Codex asks to allow the network at the first `builds` command. Say yes: it talks
 | `/builds answers-5128c0a1` | Does the piece of work behind a code that an app gave you, up to a pull request or the new version of a page |
 | `/builds:builds` | Says where you are signed in, and finds the right app |
 
-In Codex they begin with a dollar sign, such as `$builds:uploads`. You can also just ask, such as "publish this folder". If Grok Build says that `/builds` names more than one skill, type `/builds:builds`.
+In Codex they begin with a dollar sign, such as `$builds:uploads`. You can also just ask, such as "publish this folder". Codex goes by the names of the skills alone, so name the app there, such as "publish this folder on uploads". If Grok Build says that `/builds` names more than one skill, type `/builds:builds`.
 
 The plugin works through the `builds` command. The first time, the skill asks you, installs it on macOS and Linux with `curl -fsSL https://builds.so/install.sh | sh -s -- --no-skills`, and signs your machine in with `builds login`. Without `--no-skills` that line also writes the same skills into your home, for agents that have no plugin.
 
