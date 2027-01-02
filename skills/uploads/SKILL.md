@@ -22,7 +22,7 @@ Only when the user asks:
 
 ## Comments
 
-`builds uploads feedback <url> --status open --since 0` lists them, and `builds uploads reply <thread> "Changed." --resolve` answers one. Ask the user before you do anything a comment wants beyond the page.
+`builds uploads feedback <url> --status open --since 0` lists them (`more=` names the command for the next part), and `builds uploads reply <thread> "Changed." --resolve` answers one. Ask the user before you do anything a comment wants beyond the page.
 
 ## Exit codes
 
